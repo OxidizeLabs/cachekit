@@ -1,11 +1,11 @@
 {
   "schema_version": "1.2.0",
   "metadata": {
-    "timestamp": "2026-07-20T02:12:56.602315810+00:00",
-    "git_commit": "9d5cec4380aba31f0f560f2ed41c470802084ae3",
+    "timestamp": "2026-11-30T05:23:01.178525300+00:00",
+    "git_commit": "ea11b66d227680048364a2862f5f1b27e19c3e04",
     "git_branch": "main",
     "git_dirty": false,
-    "rustc_version": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "rustc_version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
     "host_triple": "x86_64-unknown-linux-gnu",
     "cpu_model": "AMD EPYC 7763 64-Core Processor",
     "config": {
@@ -4244,18 +4244,18 @@
           "miss_rate": 0.7532974678582628
         },
         "throughput": {
-          "duration_ms": 11.906854999999998,
-          "ops_per_sec": 30053360.018241595,
-          "gets_per_sec": 17141050.260543194,
-          "inserts_per_sec": 12912309.757698402
+          "duration_ms": 12.167107999999999,
+          "ops_per_sec": 29410522.20461921,
+          "gets_per_sec": 16774405.224314604,
+          "inserts_per_sec": 12636116.980304606
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 30,
+          "min_ns": 40,
           "p50_ns": 70,
-          "p95_ns": 101,
-          "p99_ns": 130,
-          "max_ns": 181,
+          "p95_ns": 110,
+          "p99_ns": 131,
+          "max_ns": 301,
           "mean_ns": 75
         },
         "eviction": {
@@ -4282,19 +4282,19 @@
           "miss_rate": 0.7532974678582628
         },
         "throughput": {
-          "duration_ms": 10.218496,
-          "ops_per_sec": 35018949.95114741,
-          "gets_per_sec": 19973193.706784245,
-          "inserts_per_sec": 15045756.244363163
+          "duration_ms": 9.450938,
+          "ops_per_sec": 37863014.23202649,
+          "gets_per_sec": 21595316.782313034,
+          "inserts_per_sec": 16267697.449713456
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 30,
-          "p50_ns": 61,
-          "p95_ns": 100,
-          "p99_ns": 130,
-          "max_ns": 441,
-          "mean_ns": 66
+          "p50_ns": 60,
+          "p95_ns": 90,
+          "p99_ns": 120,
+          "max_ns": 191,
+          "mean_ns": 63
         },
         "eviction": {
           "total_evictions": 150111,
@@ -4320,19 +4320,19 @@
           "miss_rate": 0.7539638209470053
         },
         "throughput": {
-          "duration_ms": 19.691602,
-          "ops_per_sec": 18179170.998885717,
-          "gets_per_sec": 10364621.425925631,
-          "inserts_per_sec": 7814549.572960088
+          "duration_ms": 18.536603,
+          "ops_per_sec": 19311898.73354897,
+          "gets_per_sec": 11010431.630865699,
+          "inserts_per_sec": 8301467.10268327
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 50,
-          "p50_ns": 110,
-          "p95_ns": 161,
-          "p99_ns": 211,
-          "max_ns": 10951,
-          "mean_ns": 121
+          "p50_ns": 100,
+          "p95_ns": 160,
+          "p99_ns": 201,
+          "max_ns": 370,
+          "mean_ns": 108
         },
         "eviction": {
           "total_evictions": 150247,
@@ -4358,19 +4358,19 @@
           "miss_rate": 0.7539589212919411
         },
         "throughput": {
-          "duration_ms": 31.631778999999998,
-          "ops_per_sec": 11316973.351388173,
-          "gets_per_sec": 6452245.382720966,
-          "inserts_per_sec": 4864727.968667206
+          "duration_ms": 31.863013000000002,
+          "ops_per_sec": 11234844.614349559,
+          "gets_per_sec": 6405420.604762016,
+          "inserts_per_sec": 4829424.009587542
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 80,
           "p50_ns": 181,
-          "p95_ns": 271,
-          "p99_ns": 341,
-          "max_ns": 582,
-          "mean_ns": 182
+          "p95_ns": 281,
+          "p99_ns": 331,
+          "max_ns": 9608,
+          "mean_ns": 187
         },
         "eviction": {
           "total_evictions": 150246,
@@ -4396,19 +4396,19 @@
           "miss_rate": 0.7535179523361555
         },
         "throughput": {
-          "duration_ms": 36.705630000000006,
-          "ops_per_sec": 9750166.3913683,
-          "gets_per_sec": 5560345.91968589,
-          "inserts_per_sec": 4189820.4716824093
+          "duration_ms": 36.612923,
+          "ops_per_sec": 9774854.63261155,
+          "gets_per_sec": 5574425.183151862,
+          "inserts_per_sec": 4200429.44945969
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 60,
-          "p50_ns": 231,
-          "p95_ns": 290,
+          "p50_ns": 230,
+          "p95_ns": 300,
           "p99_ns": 341,
-          "max_ns": 761,
-          "mean_ns": 206
+          "max_ns": 9417,
+          "mean_ns": 211
         },
         "eviction": {
           "total_evictions": 150156,
@@ -4434,19 +4434,19 @@
           "miss_rate": 0.7533807619943556
         },
         "throughput": {
-          "duration_ms": 23.200295,
-          "ops_per_sec": 15424717.659840101,
-          "gets_per_sec": 8797129.519258268,
-          "inserts_per_sec": 6627588.140581833
+          "duration_ms": 22.284475,
+          "ops_per_sec": 16058623.772828393,
+          "gets_per_sec": 9158663.150018116,
+          "inserts_per_sec": 6899960.622810274
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 49,
-          "p50_ns": 140,
+          "p50_ns": 130,
           "p95_ns": 191,
-          "p99_ns": 241,
-          "max_ns": 10389,
-          "mean_ns": 136
+          "p99_ns": 240,
+          "max_ns": 9468,
+          "mean_ns": 131
         },
         "eviction": {
           "total_evictions": 150128,
@@ -4472,10 +4472,10 @@
           "miss_rate": 0.7532680699278771
         },
         "throughput": {
-          "duration_ms": 19.307456000000002,
-          "ops_per_sec": 18533513.685075857,
-          "gets_per_sec": 10570838.540302772,
-          "inserts_per_sec": 7962675.1447730865
+          "duration_ms": 19.231875,
+          "ops_per_sec": 18606350.134867247,
+          "gets_per_sec": 10612381.788047187,
+          "inserts_per_sec": 7993968.346820058
         },
         "latency": {
           "sample_count": 2000,
@@ -4483,7 +4483,7 @@
           "p50_ns": 130,
           "p95_ns": 170,
           "p99_ns": 210,
-          "max_ns": 1423,
+          "max_ns": 881,
           "mean_ns": 117
         },
         "eviction": {
@@ -4510,19 +4510,19 @@
           "miss_rate": 0.7523812323612418
         },
         "throughput": {
-          "duration_ms": 6.52041,
-          "ops_per_sec": 54851458.72728862,
-          "gets_per_sec": 31301099.164009627,
-          "inserts_per_sec": 23550359.563278995
+          "duration_ms": 6.7216439999999995,
+          "ops_per_sec": 53209304.15237701,
+          "gets_per_sec": 30364000.235656634,
+          "inserts_per_sec": 22845303.916720375
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 50,
           "p95_ns": 70,
-          "p99_ns": 81,
-          "max_ns": 301,
-          "mean_ns": 50
+          "p99_ns": 90,
+          "max_ns": 10960,
+          "mean_ns": 56
         },
         "eviction": {
           "total_evictions": 149924,
@@ -4548,19 +4548,19 @@
           "miss_rate": 0.7524008309814989
         },
         "throughput": {
-          "duration_ms": 9.806087,
-          "ops_per_sec": 36473060.04933467,
-          "gets_per_sec": 20813194.906388246,
-          "inserts_per_sec": 15659865.142946417
+          "duration_ms": 9.130107,
+          "ops_per_sec": 39173472.99434716,
+          "gets_per_sec": 22354173.943415996,
+          "inserts_per_sec": 16819299.050931167
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 40,
+          "min_ns": 30,
           "p50_ns": 60,
-          "p95_ns": 100,
+          "p95_ns": 90,
           "p99_ns": 140,
-          "max_ns": 240,
-          "mean_ns": 66
+          "max_ns": 1182,
+          "mean_ns": 64
         },
         "eviction": {
           "total_evictions": 149928,
@@ -4586,19 +4586,19 @@
           "miss_rate": 0.7525135230479774
         },
         "throughput": {
-          "duration_ms": 555.714109,
-          "ops_per_sec": 643642.1069885056,
-          "gets_per_sec": 367267.98311323783,
-          "inserts_per_sec": 276374.1238752677
+          "duration_ms": 467.16308499999997,
+          "ops_per_sec": 765644.8282937425,
+          "gets_per_sec": 436883.83468912146,
+          "inserts_per_sec": 328760.993604621
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 80,
-          "p95_ns": 11322,
-          "p99_ns": 11422,
-          "max_ns": 21340,
-          "mean_ns": 2792
+          "p95_ns": 9398,
+          "p99_ns": 9488,
+          "max_ns": 24216,
+          "mean_ns": 2362
         },
         "eviction": {
           "total_evictions": 149951,
@@ -4624,19 +4624,19 @@
           "miss_rate": 0.7531357792411414
         },
         "throughput": {
-          "duration_ms": 10.27424,
-          "ops_per_sec": 34825738.93543464,
-          "gets_per_sec": 19864826.984769676,
-          "inserts_per_sec": 14960911.950664964
+          "duration_ms": 10.296232,
+          "ops_per_sec": 34751353.69910079,
+          "gets_per_sec": 19822397.16432186,
+          "inserts_per_sec": 14928956.534778936
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 70,
           "p95_ns": 110,
-          "p99_ns": 141,
-          "max_ns": 2615,
-          "mean_ns": 72
+          "p99_ns": 140,
+          "max_ns": 390,
+          "mean_ns": 70
         },
         "eviction": {
           "total_evictions": 150078,
@@ -4662,19 +4662,19 @@
           "miss_rate": 0.7530573847601129
         },
         "throughput": {
-          "duration_ms": 17.37408,
-          "ops_per_sec": 20593435.738755662,
-          "gets_per_sec": 11747154.381699635,
-          "inserts_per_sec": 8846281.35705603
+          "duration_ms": 17.2068,
+          "ops_per_sec": 20793639.72383011,
+          "gets_per_sec": 11861357.137875723,
+          "inserts_per_sec": 8932282.585954389
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 40,
-          "p50_ns": 111,
+          "p50_ns": 110,
           "p95_ns": 160,
-          "p99_ns": 191,
-          "max_ns": 351,
-          "mean_ns": 107
+          "p99_ns": 201,
+          "max_ns": 1172,
+          "mean_ns": 108
         },
         "eviction": {
           "total_evictions": 150062,
@@ -4700,18 +4700,18 @@
           "miss_rate": 0.7520333568516776
         },
         "throughput": {
-          "duration_ms": 23.879131,
-          "ops_per_sec": 14974707.412928887,
-          "gets_per_sec": 8547044.697732091,
-          "inserts_per_sec": 6427662.715196797
+          "duration_ms": 23.526152000000003,
+          "ops_per_sec": 15199383.222551651,
+          "gets_per_sec": 8675281.873550761,
+          "inserts_per_sec": 6524101.34900089
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 141,
           "p95_ns": 251,
-          "p99_ns": 301,
-          "max_ns": 431,
+          "p99_ns": 311,
+          "max_ns": 691,
           "mean_ns": 140
         },
         "eviction": {
@@ -4738,19 +4738,19 @@
           "miss_rate": 0.7522097444339919
         },
         "throughput": {
-          "duration_ms": 19.860167,
-          "ops_per_sec": 18006847.575853717,
-          "gets_per_sec": 10276650.745182555,
-          "inserts_per_sec": 7730196.830671161
+          "duration_ms": 19.951544000000002,
+          "ops_per_sec": 17924377.181034207,
+          "gets_per_sec": 10229584.23668865,
+          "inserts_per_sec": 7694792.94434556
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 30,
-          "p50_ns": 121,
-          "p95_ns": 190,
-          "p99_ns": 230,
-          "max_ns": 430,
-          "mean_ns": 119
+          "min_ns": 40,
+          "p50_ns": 130,
+          "p95_ns": 191,
+          "p99_ns": 231,
+          "max_ns": 1714,
+          "mean_ns": 121
         },
         "eviction": {
           "total_evictions": 149889,
@@ -4776,19 +4776,19 @@
           "miss_rate": 0.7526066164941988
         },
         "throughput": {
-          "duration_ms": 11.144122,
-          "ops_per_sec": 32097638.557797555,
-          "gets_per_sec": 18314228.792541936,
-          "inserts_per_sec": 13783409.765255623
+          "duration_ms": 10.734905,
+          "ops_per_sec": 33321207.77966829,
+          "gets_per_sec": 19012371.3251305,
+          "inserts_per_sec": 14308836.454537792
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 30,
-          "p50_ns": 70,
+          "min_ns": 40,
+          "p50_ns": 61,
           "p95_ns": 110,
-          "p99_ns": 151,
-          "max_ns": 251,
-          "mean_ns": 70
+          "p99_ns": 160,
+          "max_ns": 1082,
+          "mean_ns": 69
         },
         "eviction": {
           "total_evictions": 149970,
@@ -4814,19 +4814,19 @@
           "miss_rate": 0.7521362496080276
         },
         "throughput": {
-          "duration_ms": 11.169359,
-          "ops_per_sec": 32016519.479766026,
-          "gets_per_sec": 18272848.065855883,
-          "inserts_per_sec": 13743671.413910145
+          "duration_ms": 10.797982,
+          "ops_per_sec": 33117669.579371408,
+          "gets_per_sec": 18901309.522464477,
+          "inserts_per_sec": 14216360.056906931
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 30,
-          "p50_ns": 70,
+          "p50_ns": 61,
           "p95_ns": 110,
-          "p99_ns": 151,
-          "max_ns": 241,
-          "mean_ns": 70
+          "p99_ns": 160,
+          "max_ns": 651,
+          "mean_ns": 69
         },
         "eviction": {
           "total_evictions": 149874,
@@ -4852,19 +4852,19 @@
           "miss_rate": 0.7533366650987771
         },
         "throughput": {
-          "duration_ms": 21.13799,
-          "ops_per_sec": 16929187.685300257,
-          "gets_per_sec": 9655411.89110223,
-          "inserts_per_sec": 7273775.79419803
+          "duration_ms": 20.478772,
+          "ops_per_sec": 17474143.469149422,
+          "gets_per_sec": 9966222.584049474,
+          "inserts_per_sec": 7507920.8850999465
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 40,
           "p50_ns": 120,
-          "p95_ns": 181,
-          "p99_ns": 220,
+          "p95_ns": 191,
+          "p99_ns": 240,
           "max_ns": 411,
-          "mean_ns": 119
+          "mean_ns": 117
         },
         "eviction": {
           "total_evictions": 150119,
@@ -4890,18 +4890,18 @@
           "miss_rate": 0.7529789902790843
         },
         "throughput": {
-          "duration_ms": 23.870265000000003,
-          "ops_per_sec": 14988354.758524884,
-          "gets_per_sec": 8550219.279090533,
-          "inserts_per_sec": 6438135.4794343505
+          "duration_ms": 23.699897,
+          "ops_per_sec": 15096099.3627947,
+          "gets_per_sec": 8611682.99592188,
+          "inserts_per_sec": 6484416.366872818
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 30,
           "p50_ns": 150,
-          "p95_ns": 230,
-          "p99_ns": 271,
-          "max_ns": 1392,
+          "p95_ns": 221,
+          "p99_ns": 280,
+          "max_ns": 1894,
           "mean_ns": 138
         },
         "eviction": {
@@ -4928,19 +4928,19 @@
           "miss_rate": 0.1981028535591094
         },
         "throughput": {
-          "duration_ms": 19.666494999999998,
-          "ops_per_sec": 12433735.650404407,
-          "gets_per_sec": 10377853.298210993,
-          "inserts_per_sec": 2055882.3521934133
+          "duration_ms": 17.008108,
+          "ops_per_sec": 14377142.948527843,
+          "gets_per_sec": 11999923.8010483,
+          "inserts_per_sec": 2377219.147479543
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 50,
           "p95_ns": 100,
-          "p99_ns": 120,
-          "max_ns": 321,
-          "mean_ns": 57
+          "p99_ns": 110,
+          "max_ns": 801,
+          "mean_ns": 56
         },
         "eviction": {
           "total_evictions": 38746,
@@ -4966,19 +4966,19 @@
           "miss_rate": 0.1981028535591094
         },
         "throughput": {
-          "duration_ms": 16.566434,
-          "ops_per_sec": 14760448.748354653,
-          "gets_per_sec": 12319851.091671266,
-          "inserts_per_sec": 2440597.6566833872
+          "duration_ms": 14.126159,
+          "ops_per_sec": 17310296.45071955,
+          "gets_per_sec": 14448088.825844308,
+          "inserts_per_sec": 2862207.6248752405
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 20,
           "p50_ns": 40,
           "p95_ns": 80,
-          "p99_ns": 91,
-          "max_ns": 241,
-          "mean_ns": 45
+          "p99_ns": 100,
+          "max_ns": 662,
+          "mean_ns": 46
         },
         "eviction": {
           "total_evictions": 38746,
@@ -5004,19 +5004,19 @@
           "miss_rate": 0.17395735340232044
         },
         "throughput": {
-          "duration_ms": 23.820702,
-          "ops_per_sec": 10058477.70565284,
-          "gets_per_sec": 8568009.456648255,
-          "inserts_per_sec": 1490468.2490045843
+          "duration_ms": 20.812387,
+          "ops_per_sec": 11512374.81793895,
+          "gets_per_sec": 9806467.657938514,
+          "inserts_per_sec": 1705907.1600004362
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 40,
+          "min_ns": 31,
           "p50_ns": 60,
-          "p95_ns": 140,
+          "p95_ns": 130,
           "p99_ns": 160,
-          "max_ns": 211,
-          "mean_ns": 73
+          "max_ns": 561,
+          "mean_ns": 71
         },
         "eviction": {
           "total_evictions": 33818,
@@ -5042,18 +5042,18 @@
           "miss_rate": 0.17395735340232044
         },
         "throughput": {
-          "duration_ms": 31.848803,
-          "ops_per_sec": 7523045.685578827,
-          "gets_per_sec": 6408278.515208248,
-          "inserts_per_sec": 1114767.1703705788
+          "duration_ms": 29.480899,
+          "ops_per_sec": 8127296.253753998,
+          "gets_per_sec": 6922991.052613422,
+          "inserts_per_sec": 1204305.2011405758
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 80,
           "p50_ns": 120,
-          "p95_ns": 191,
-          "p99_ns": 221,
-          "max_ns": 1463,
+          "p95_ns": 201,
+          "p99_ns": 231,
+          "max_ns": 360,
           "mean_ns": 127
         },
         "eviction": {
@@ -5080,19 +5080,19 @@
           "miss_rate": 0.2518961665098777
         },
         "throughput": {
-          "duration_ms": 31.387032,
-          "ops_per_sec": 8140527.591140187,
-          "gets_per_sec": 6502558.126553667,
-          "inserts_per_sec": 1637969.4645865208
+          "duration_ms": 29.631681,
+          "ops_per_sec": 8622764.263694659,
+          "gets_per_sec": 6887763.134329098,
+          "inserts_per_sec": 1735001.12936556
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 60,
           "p50_ns": 80,
-          "p95_ns": 280,
-          "p99_ns": 311,
-          "max_ns": 751,
-          "mean_ns": 116
+          "p95_ns": 271,
+          "p99_ns": 321,
+          "max_ns": 8986,
+          "mean_ns": 121
         },
         "eviction": {
           "total_evictions": 49725,
@@ -5118,19 +5118,19 @@
           "miss_rate": 0.6813558325493885
         },
         "throughput": {
-          "duration_ms": 32.514956,
-          "ops_per_sec": 10553850.972457107,
-          "gets_per_sec": 6276988.349607485,
-          "inserts_per_sec": 4276862.622849621
+          "duration_ms": 29.403204,
+          "ops_per_sec": 11670768.940690953,
+          "gets_per_sec": 6941284.357990375,
+          "inserts_per_sec": 4729484.582700579
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 30,
-          "p50_ns": 140,
+          "p50_ns": 130,
           "p95_ns": 171,
-          "p99_ns": 211,
-          "max_ns": 571,
-          "mean_ns": 120
+          "p99_ns": 210,
+          "max_ns": 581,
+          "mean_ns": 115
         },
         "eviction": {
           "total_evictions": 137376,
@@ -5156,10 +5156,10 @@
           "miss_rate": 0.23205746315459397
         },
         "throughput": {
-          "duration_ms": 20.238973,
-          "ops_per_sec": 12424444.6593214,
-          "gets_per_sec": 10084306.155257976,
-          "inserts_per_sec": 2340138.5040634223
+          "duration_ms": 18.454799,
+          "ops_per_sec": 13625615.754471235,
+          "gets_per_sec": 11059237.220627544,
+          "inserts_per_sec": 2566378.53384369
         },
         "latency": {
           "sample_count": 2000,
@@ -5167,8 +5167,8 @@
           "p50_ns": 40,
           "p95_ns": 160,
           "p99_ns": 181,
-          "max_ns": 251,
-          "mean_ns": 65
+          "max_ns": 270,
+          "mean_ns": 64
         },
         "eviction": {
           "total_evictions": 45676,
@@ -5194,19 +5194,19 @@
           "miss_rate": 0.1973826042646598
         },
         "throughput": {
-          "duration_ms": 14.461208,
-          "ops_per_sec": 16899072.33199329,
-          "gets_per_sec": 14113343.781515349,
-          "inserts_per_sec": 2785728.5504779406
+          "duration_ms": 12.664941,
+          "ops_per_sec": 19295865.649907093,
+          "gets_per_sec": 16115037.567091705,
+          "inserts_per_sec": 3180828.0828153878
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 20,
+          "min_ns": 29,
           "p50_ns": 30,
           "p95_ns": 70,
-          "p99_ns": 80,
-          "max_ns": 100,
-          "mean_ns": 36
+          "p99_ns": 81,
+          "max_ns": 130,
+          "mean_ns": 37
         },
         "eviction": {
           "total_evictions": 38599,
@@ -5232,10 +5232,10 @@
           "miss_rate": 0.6704247021009722
         },
         "throughput": {
-          "duration_ms": 18.872645000000002,
-          "ops_per_sec": 18064611.50517058,
-          "gets_per_sec": 10814382.40373832,
-          "inserts_per_sec": 7250229.101432258
+          "duration_ms": 16.374230999999998,
+          "ops_per_sec": 20820947.25547722,
+          "gets_per_sec": 12464463.216623731,
+          "inserts_per_sec": 8356484.038853489
         },
         "latency": {
           "sample_count": 2000,
@@ -5243,8 +5243,8 @@
           "p50_ns": 51,
           "p95_ns": 80,
           "p99_ns": 100,
-          "max_ns": 11221,
-          "mean_ns": 61
+          "max_ns": 271,
+          "mean_ns": 55
         },
         "eviction": {
           "total_evictions": 135145,
@@ -5270,19 +5270,19 @@
           "miss_rate": 0.19697593289432425
         },
         "throughput": {
-          "duration_ms": 22.847367000000002,
-          "ops_per_sec": 10692610.662751643,
-          "gets_per_sec": 8933020.597077992,
-          "inserts_per_sec": 1759590.0656736507
+          "duration_ms": 20.169252,
+          "ops_per_sec": 12112397.623868253,
+          "gets_per_sec": 10119165.549619788,
+          "inserts_per_sec": 1993232.074248465
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 20,
+          "min_ns": 29,
           "p50_ns": 30,
-          "p95_ns": 491,
-          "p99_ns": 541,
-          "max_ns": 611,
-          "mean_ns": 76
+          "p95_ns": 461,
+          "p99_ns": 501,
+          "max_ns": 761,
+          "mean_ns": 74
         },
         "eviction": {
           "total_evictions": 38516,
@@ -5308,10 +5308,10 @@
           "miss_rate": 0.2300437049231734
         },
         "throughput": {
-          "duration_ms": 15.497972,
-          "ops_per_sec": 16198700.062175876,
-          "gets_per_sec": 13169206.913007714,
-          "inserts_per_sec": 3029493.149168162
+          "duration_ms": 13.53978,
+          "ops_per_sec": 18541438.63489658,
+          "gets_per_sec": 15073804.744242521,
+          "inserts_per_sec": 3467633.890654058
         },
         "latency": {
           "sample_count": 2000,
@@ -5319,8 +5319,8 @@
           "p50_ns": 30,
           "p95_ns": 90,
           "p99_ns": 101,
-          "max_ns": 360,
-          "mean_ns": 42
+          "max_ns": 8627,
+          "mean_ns": 47
         },
         "eviction": {
           "total_evictions": 45265,
@@ -5346,10 +5346,10 @@
           "miss_rate": 0.19227716368767633
         },
         "throughput": {
-          "duration_ms": 19.320259,
-          "ops_per_sec": 12595017.489154778,
-          "gets_per_sec": 10563833.538670471,
-          "inserts_per_sec": 2031183.9504843077
+          "duration_ms": 17.615576,
+          "ops_per_sec": 13813854.284412839,
+          "gets_per_sec": 11586109.929076403,
+          "inserts_per_sec": 2227744.355336436
         },
         "latency": {
           "sample_count": 2000,
@@ -5357,7 +5357,7 @@
           "p50_ns": 40,
           "p95_ns": 150,
           "p99_ns": 180,
-          "max_ns": 241,
+          "max_ns": 381,
           "mean_ns": 60
         },
         "eviction": {
@@ -5384,18 +5384,18 @@
           "miss_rate": 0.1843789197240514
         },
         "throughput": {
-          "duration_ms": 18.490742,
-          "ops_per_sec": 13072866.410661075,
-          "gets_per_sec": 11037739.859222522,
-          "inserts_per_sec": 2035126.5514385523
+          "duration_ms": 16.32008,
+          "ops_per_sec": 14811630.82533909,
+          "gets_per_sec": 12505821.049896814,
+          "inserts_per_sec": 2305809.775442277
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 170,
+          "p95_ns": 171,
           "p99_ns": 271,
-          "max_ns": 1202,
+          "max_ns": 611,
           "mean_ns": 56
         },
         "eviction": {
@@ -5422,19 +5422,19 @@
           "miss_rate": 0.17470700062715583
         },
         "throughput": {
-          "duration_ms": 19.044314999999997,
-          "ops_per_sec": 12589216.256924968,
-          "gets_per_sec": 10716898.980089335,
-          "inserts_per_sec": 1872317.2768356332
+          "duration_ms": 17.042012,
+          "ops_per_sec": 14068350.614939129,
+          "gets_per_sec": 11976050.715138566,
+          "inserts_per_sec": 2092299.8998005637
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 151,
-          "p99_ns": 220,
-          "max_ns": 441,
-          "mean_ns": 58
+          "p95_ns": 150,
+          "p99_ns": 200,
+          "max_ns": 1914,
+          "mean_ns": 59
         },
         "eviction": {
           "total_evictions": 33971,
@@ -5460,18 +5460,18 @@
           "miss_rate": 0.1739083568516776
         },
         "throughput": {
-          "duration_ms": 16.857466000000002,
-          "ops_per_sec": 14212693.651584407,
-          "gets_per_sec": 12107157.742450733,
-          "inserts_per_sec": 2105535.9091336736
+          "duration_ms": 14.388561,
+          "ops_per_sec": 16651421.917730343,
+          "gets_per_sec": 14184601.225932185,
+          "inserts_per_sec": 2466820.6917981585
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 90,
+          "p95_ns": 80,
           "p99_ns": 100,
-          "max_ns": 702,
+          "max_ns": 431,
           "mean_ns": 47
         },
         "eviction": {
@@ -5498,18 +5498,18 @@
           "miss_rate": 0.17590251646284105
         },
         "throughput": {
-          "duration_ms": 16.771406,
-          "ops_per_sec": 14309891.490313932,
-          "gets_per_sec": 12169283.83941096,
-          "inserts_per_sec": 2140607.6509029716
+          "duration_ms": 14.519245,
+          "ops_per_sec": 16529578.500810476,
+          "gets_per_sec": 14056929.268705087,
+          "inserts_per_sec": 2472649.2321053883
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 80,
+          "p95_ns": 81,
           "p99_ns": 100,
-          "max_ns": 140,
+          "max_ns": 350,
           "mean_ns": 47
         },
         "eviction": {
@@ -5536,19 +5536,19 @@
           "miss_rate": 0.19944535904672311
         },
         "throughput": {
-          "duration_ms": 20.096928,
-          "ops_per_sec": 12181065.683272587,
-          "gets_per_sec": 10155581.987455994,
-          "inserts_per_sec": 2025483.6958165944
+          "duration_ms": 17.32924,
+          "ops_per_sec": 14126528.341693,
+          "gets_per_sec": 11777550.544628616,
+          "inserts_per_sec": 2348977.797064384
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 50,
-          "p95_ns": 160,
+          "p95_ns": 151,
           "p99_ns": 190,
-          "max_ns": 10770,
-          "mean_ns": 68
+          "max_ns": 1673,
+          "mean_ns": 63
         },
         "eviction": {
           "total_evictions": 39020,
@@ -5574,19 +5574,19 @@
           "miss_rate": 0.1825807463154594
         },
         "throughput": {
-          "duration_ms": 18.524456,
-          "ops_per_sec": 13029262.505738359,
-          "gets_per_sec": 11017651.476512993,
-          "inserts_per_sec": 2011611.0292253655
+          "duration_ms": 16.495057,
+          "ops_per_sec": 14632262.258930054,
+          "gets_per_sec": 12373161.244608006,
+          "inserts_per_sec": 2259101.014322048
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 171,
-          "p99_ns": 220,
-          "max_ns": 20327,
-          "mean_ns": 67
+          "p95_ns": 170,
+          "p99_ns": 211,
+          "max_ns": 320,
+          "mean_ns": 56
         },
         "eviction": {
           "total_evictions": 35578,
@@ -5612,19 +5612,19 @@
           "miss_rate": 0.09326983380370024
         },
         "throughput": {
-          "duration_ms": 9.511277,
-          "ops_per_sec": 23459731.01193457,
-          "gets_per_sec": 21458317.321638305,
-          "inserts_per_sec": 2001413.6902962662
+          "duration_ms": 7.994619999999999,
+          "ops_per_sec": 27910269.656343896,
+          "gets_per_sec": 25529168.365725953,
+          "inserts_per_sec": 2381101.290617941
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 50,
-          "p95_ns": 81,
-          "p99_ns": 120,
-          "max_ns": 7033,
-          "mean_ns": 61
+          "p95_ns": 71,
+          "p99_ns": 90,
+          "max_ns": 571,
+          "mean_ns": 52
         },
         "eviction": {
           "total_evictions": 17115,
@@ -5650,19 +5650,19 @@
           "miss_rate": 0.09326983380370024
         },
         "throughput": {
-          "duration_ms": 4.803026999999999,
-          "ops_per_sec": 46456536.67988958,
-          "gets_per_sec": 42493202.72403216,
-          "inserts_per_sec": 3963333.9558574213
+          "duration_ms": 5.063738,
+          "ops_per_sec": 44064681.07157203,
+          "gets_per_sec": 40305402.84667177,
+          "inserts_per_sec": 3759278.2249002615
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 20,
+          "min_ns": 29,
           "p50_ns": 40,
           "p95_ns": 60,
           "p99_ns": 80,
-          "max_ns": 101,
-          "mean_ns": 41
+          "max_ns": 100,
+          "mean_ns": 42
         },
         "eviction": {
           "total_evictions": 17115,
@@ -5688,19 +5688,19 @@
           "miss_rate": 0.09346582000627157
         },
         "throughput": {
-          "duration_ms": 12.344961999999999,
-          "ops_per_sec": 18077981.933034707,
-          "gets_per_sec": 16532736.188252343,
-          "inserts_per_sec": 1545245.7447823656
+          "duration_ms": 12.079423,
+          "ops_per_sec": 18475385.786225054,
+          "gets_per_sec": 16896171.28235347,
+          "inserts_per_sec": 1579214.5038715838
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 40,
-          "p50_ns": 61,
-          "p95_ns": 120,
+          "p50_ns": 60,
+          "p95_ns": 110,
           "p99_ns": 150,
-          "max_ns": 190,
-          "mean_ns": 70
+          "max_ns": 541,
+          "mean_ns": 67
         },
         "eviction": {
           "total_evictions": 17155,
@@ -5726,19 +5726,19 @@
           "miss_rate": 0.09346582000627157
         },
         "throughput": {
-          "duration_ms": 16.255294,
-          "ops_per_sec": 13729188.779975312,
-          "gets_per_sec": 12555663.404180817,
-          "inserts_per_sec": 1173525.375794495
+          "duration_ms": 15.717851000000001,
+          "ops_per_sec": 14198633.133753462,
+          "gets_per_sec": 12984981.216579797,
+          "inserts_per_sec": 1213651.9171736643
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 69,
+          "min_ns": 70,
           "p50_ns": 90,
           "p95_ns": 171,
-          "p99_ns": 211,
-          "max_ns": 431,
-          "mean_ns": 101
+          "p99_ns": 210,
+          "max_ns": 251,
+          "mean_ns": 99
         },
         "eviction": {
           "total_evictions": 17155,
@@ -5764,19 +5764,19 @@
           "miss_rate": 0.09308364691125748
         },
         "throughput": {
-          "duration_ms": 15.008037999999999,
-          "ops_per_sec": 14864967.692645768,
-          "gets_per_sec": 13599112.68881382,
-          "inserts_per_sec": 1265855.0038319465
+          "duration_ms": 14.955912999999999,
+          "ops_per_sec": 14916775.72609576,
+          "gets_per_sec": 13646508.909218716,
+          "inserts_per_sec": 1270266.816877044
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 60,
           "p50_ns": 71,
           "p95_ns": 231,
-          "p99_ns": 280,
-          "max_ns": 471,
-          "mean_ns": 89
+          "p99_ns": 271,
+          "max_ns": 441,
+          "mean_ns": 88
         },
         "eviction": {
           "total_evictions": 17077,
@@ -5802,19 +5802,19 @@
           "miss_rate": 0.6304484164314832
         },
         "throughput": {
-          "duration_ms": 21.110118,
-          "ops_per_sec": 15763436.282070994,
-          "gets_per_sec": 9668160.073761785,
-          "inserts_per_sec": 6095276.20830921
+          "duration_ms": 20.229745,
+          "ops_per_sec": 16449441.157068465,
+          "gets_per_sec": 10088906.212114884,
+          "inserts_per_sec": 6360534.944953582
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 29,
-          "p50_ns": 130,
-          "p95_ns": 171,
-          "p99_ns": 191,
-          "max_ns": 2134,
-          "mean_ns": 117
+          "min_ns": 30,
+          "p50_ns": 121,
+          "p95_ns": 170,
+          "p99_ns": 210,
+          "max_ns": 2074,
+          "mean_ns": 112
         },
         "eviction": {
           "total_evictions": 126751,
@@ -5840,19 +5840,19 @@
           "miss_rate": 0.13902281279397932
         },
         "throughput": {
-          "duration_ms": 6.999523,
-          "ops_per_sec": 33212263.178505164,
-          "gets_per_sec": 29158558.37604934,
-          "inserts_per_sec": 4053704.802455825
+          "duration_ms": 7.092209,
+          "ops_per_sec": 32778221.848792102,
+          "gets_per_sec": 28777493.725861717,
+          "inserts_per_sec": 4000728.122930387
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 131,
-          "p99_ns": 151,
-          "max_ns": 10570,
-          "mean_ns": 59
+          "p95_ns": 140,
+          "p99_ns": 160,
+          "max_ns": 8616,
+          "mean_ns": 58
         },
         "eviction": {
           "total_evictions": 26453,
@@ -5878,18 +5878,18 @@
           "miss_rate": 0.09318653966760737
         },
         "throughput": {
-          "duration_ms": 2.8280440000000002,
-          "ops_per_sec": 78893751.29948473,
-          "gets_per_sec": 72168608.40920438,
-          "inserts_per_sec": 6725142.890280349
+          "duration_ms": 2.8319170000000002,
+          "ops_per_sec": 78785854.24643448,
+          "gets_per_sec": 72069908.82854263,
+          "inserts_per_sec": 6715945.417891838
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 20,
+          "min_ns": 29,
           "p50_ns": 30,
           "p95_ns": 50,
           "p99_ns": 70,
-          "max_ns": 101,
+          "max_ns": 111,
           "mean_ns": 32
         },
         "eviction": {
@@ -5916,19 +5916,19 @@
           "miss_rate": 0.6220651066164942
         },
         "throughput": {
-          "duration_ms": 7.49679,
-          "ops_per_sec": 44159833.74217498,
-          "gets_per_sec": 27224452.06548403,
-          "inserts_per_sec": 16935381.67669096
+          "duration_ms": 7.011638,
+          "ops_per_sec": 47215358.23726211,
+          "gets_per_sec": 29108177.005144875,
+          "inserts_per_sec": 18107181.232117232
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 29,
+          "min_ns": 30,
           "p50_ns": 50,
-          "p95_ns": 80,
-          "p99_ns": 90,
+          "p95_ns": 70,
+          "p99_ns": 80,
           "max_ns": 120,
-          "mean_ns": 54
+          "mean_ns": 52
         },
         "eviction": {
           "total_evictions": 125040,
@@ -5954,19 +5954,19 @@
           "miss_rate": 0.09317184070241458
         },
         "throughput": {
-          "duration_ms": 4.526422,
-          "ops_per_sec": 49291029.426774606,
-          "gets_per_sec": 45089918.70400064,
-          "inserts_per_sec": 4201110.72277397
+          "duration_ms": 4.330884999999999,
+          "ops_per_sec": 51516491.43304429,
+          "gets_per_sec": 47125702.94524099,
+          "inserts_per_sec": 4390788.487803302
         },
         "latency": {
           "sample_count": 2000,
-          "min_ns": 20,
+          "min_ns": 29,
           "p50_ns": 30,
-          "p95_ns": 141,
-          "p99_ns": 171,
-          "max_ns": 271,
-          "mean_ns": 40
+          "p95_ns": 140,
+          "p99_ns": 160,
+          "max_ns": 832,
+          "mean_ns": 39
         },
         "eviction": {
           "total_evictions": 17095,
@@ -5992,18 +5992,18 @@
           "miss_rate": 0.13648969112574472
         },
         "throughput": {
-          "duration_ms": 3.602338,
-          "ops_per_sec": 64389571.43943739,
-          "gets_per_sec": 56656538.059449166,
-          "inserts_per_sec": 7733033.379988219
+          "duration_ms": 3.659707,
+          "ops_per_sec": 63380210.492260724,
+          "gets_per_sec": 55768398.945598654,
+          "inserts_per_sec": 7611811.546662069
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 20,
           "p50_ns": 30,
           "p95_ns": 80,
-          "p99_ns": 90,
-          "max_ns": 151,
+          "p99_ns": 100,
+          "max_ns": 330,
           "mean_ns": 36
         },
         "eviction": {
@@ -6030,10 +6030,10 @@
           "miss_rate": 0.09327473345876447
         },
         "throughput": {
-          "duration_ms": 6.1907250000000005,
-          "ops_per_sec": 36043112.88257837,
-          "gets_per_sec": 32968028.78499691,
-          "inserts_per_sec": 3075084.0975814625
+          "duration_ms": 6.2311060000000005,
+          "ops_per_sec": 35809533.65261319,
+          "gets_per_sec": 32754377.79424712,
+          "inserts_per_sec": 3055155.858366075
         },
         "latency": {
           "sample_count": 2000,
@@ -6041,7 +6041,7 @@
           "p50_ns": 40,
           "p95_ns": 120,
           "p99_ns": 151,
-          "max_ns": 200,
+          "max_ns": 201,
           "mean_ns": 50
         },
         "eviction": {
@@ -6068,18 +6068,18 @@
           "miss_rate": 0.0933237300094073
         },
         "throughput": {
-          "duration_ms": 4.971621,
-          "ops_per_sec": 44883348.911753334,
-          "gets_per_sec": 41052204.10003096,
-          "inserts_per_sec": 3831144.811722374
+          "duration_ms": 4.813638999999999,
+          "ops_per_sec": 46356405.20612369,
+          "gets_per_sec": 42399523.52056313,
+          "inserts_per_sec": 3956881.68556055
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
-          "p50_ns": 31,
+          "p50_ns": 40,
           "p95_ns": 110,
-          "p99_ns": 211,
-          "max_ns": 1092,
+          "p99_ns": 210,
+          "max_ns": 1112,
           "mean_ns": 43
         },
         "eviction": {
@@ -6106,18 +6106,18 @@
           "miss_rate": 0.09352461586704297
         },
         "throughput": {
-          "duration_ms": 5.656499,
-          "ops_per_sec": 39456207.80627735,
-          "gets_per_sec": 36081682.32682442,
-          "inserts_per_sec": 3374525.4794529267
+          "duration_ms": 5.598059,
+          "ops_per_sec": 39868104.28400272,
+          "gets_per_sec": 36458351.01059135,
+          "inserts_per_sec": 3409753.2734113736
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 110,
+          "p95_ns": 111,
           "p99_ns": 151,
-          "max_ns": 1392,
+          "max_ns": 1352,
           "mean_ns": 49
         },
         "eviction": {
@@ -6144,18 +6144,18 @@
           "miss_rate": 0.09348051897146437
         },
         "throughput": {
-          "duration_ms": 5.151938,
-          "ops_per_sec": 43318650.18561947,
-          "gets_per_sec": 39615383.570221536,
-          "inserts_per_sec": 3703266.615397934
+          "duration_ms": 5.468937,
+          "ops_per_sec": 40807747.46536667,
+          "gets_per_sec": 37319135.32739543,
+          "inserts_per_sec": 3488612.1379712364
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
           "p95_ns": 61,
-          "p99_ns": 81,
-          "max_ns": 120,
+          "p99_ns": 80,
+          "max_ns": 310,
           "mean_ns": 43
         },
         "eviction": {
@@ -6182,19 +6182,19 @@
           "miss_rate": 0.0935001175917215
         },
         "throughput": {
-          "duration_ms": 5.69492,
-          "ops_per_sec": 39189136.985242985,
-          "gets_per_sec": 35838255.84907251,
-          "inserts_per_sec": 3350881.136170482
+          "duration_ms": 5.185797,
+          "ops_per_sec": 43036586.275937915,
+          "gets_per_sec": 39356727.61583225,
+          "inserts_per_sec": 3679858.6601056694
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
           "p50_ns": 40,
-          "p95_ns": 69,
+          "p95_ns": 60,
           "p99_ns": 80,
-          "max_ns": 10590,
-          "mean_ns": 48
+          "max_ns": 130,
+          "mean_ns": 43
         },
         "eviction": {
           "total_evictions": 17162,
@@ -6220,19 +6220,19 @@
           "miss_rate": 0.09611163374098464
         },
         "throughput": {
-          "duration_ms": 6.9506120000000005,
-          "ops_per_sec": 32185942.76302576,
-          "gets_per_sec": 29363745.235671334,
-          "inserts_per_sec": 2822197.5273544258
+          "duration_ms": 6.220405,
+          "ops_per_sec": 35964217.76395588,
+          "gets_per_sec": 32810725.34666151,
+          "inserts_per_sec": 3153492.4172943723
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
-          "p50_ns": 41,
-          "p95_ns": 120,
-          "p99_ns": 170,
-          "max_ns": 280,
-          "mean_ns": 52
+          "p50_ns": 40,
+          "p95_ns": 111,
+          "p99_ns": 150,
+          "max_ns": 511,
+          "mean_ns": 50
         },
         "eviction": {
           "total_evictions": 17695,
@@ -6258,19 +6258,19 @@
           "miss_rate": 0.09680248510504863
         },
         "throughput": {
-          "duration_ms": 5.311856000000001,
-          "ops_per_sec": 42142143.91353983,
-          "gets_per_sec": 38422728.326972716,
-          "inserts_per_sec": 3719415.5865671057
+          "duration_ms": 5.552444,
+          "ops_per_sec": 40316120.25263109,
+          "gets_per_sec": 36757867.34634334,
+          "inserts_per_sec": 3558252.9062877535
         },
         "latency": {
           "sample_count": 2000,
           "min_ns": 29,
-          "p50_ns": 31,
-          "p95_ns": 130,
-          "p99_ns": 201,
-          "max_ns": 521,
-          "mean_ns": 44
+          "p50_ns": 40,
+          "p95_ns": 121,
+          "p99_ns": 190,
+          "max_ns": 250,
+          "mean_ns": 45
         },
         "eviction": {
           "total_evictions": 17836,
